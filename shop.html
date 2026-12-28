@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOIRVA | Oversized Tee</title>
+    <link rel="icon" type="image/png" href="image/noirva-logo.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <a href="index.html">
+                <img src="image/noirva-logo.jpg" alt="NOIRVA Logo">
+                <span>NOIRVA</span>
+            </a>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#oversized-tee">Oversized Tee</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#cart" id="cart-link">Cart (0)</a></li>
+                <li><a href="#login">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="oversized-tee" class="products">
+            <h2>Oversized Tee</h2>
+            <div class="product-grid">
+
+                <!-- Tee 1 -->
+                <div class="product-card" data-name="NOIRVA Win In Silence Tee">
+                    <div class="product-img-box">
+                        <img src="image/noirva-win.jpg" alt="NOIRVA Win In Silence Oversized Tee">
+                    </div>
+                    <h3>Win In Silence Oversized Tee</h3>
+                    <div class="options">
+                        <select class="size-select" aria-label="Select Size">
+                            <option value="M">Size: M</option>
+                            <option value="L">Size: L</option>
+                            <option value="XL">Size: XL</option>
+                        </select>
+                        <select class="gender-select" aria-label="Select Category">
+                            <option value="Men">Men</option>                           
+                        </select>
+                    </div>
+                    <button class="btn add-to-cart" type="button">Add to Cart</button>
+                </div>
+
+                <!-- Tee 2 -->
+                <div class="product-card" data-name="NOIRVA 27 Angel Tee">
+                    <div class="product-img-box">
+                        <img src="image/noirva-angel.jpg" alt="NOIRVA 27 Angel Oversized Tee">
+                    </div>
+                    <h3>NOIRVA 27 Angel Oversized Tee</h3>
+                    <div class="options">
+                        <select class="size-select" aria-label="Select Size">
+                            <option value="M">Size: M</option>
+                            <option value="L">Size: L</option>
+                            <option value="XL">Size: XL</option>
+                        </select>
+                        <select class="gender-select" aria-label="Select Category">
+                            <option value="Men">Men</option>                           
+                        </select>
+                    </div>
+                    <button class="btn add-to-cart" type="button">Add to Cart</button>
+                </div>
+
+                <!-- Tee 3 -->
+                <div class="product-card" data-name="NOIRVA Love Floral Tee">
+                    <div class="product-img-box">
+                        <img src="image/noirva-love.jpg" alt="NOIRVA Love Floral Oversized Tee">
+                    </div>
+                    <h3>Love Floral Oversized Tee</h3>
+                    <div class="options">
+                        <select class="size-select" aria-label="Select Size">
+                            <option value="M">Size: M</option>
+                            <option value="L">Size: L</option>
+                        </select>
+                        <select class="gender-select" aria-label="Select Category">                           >
+                            <option value="Female">Female</option>
+                        </select>
+                    </div>
+                    <button class="btn add-to-cart" type="button">Add to Cart</button>
+                </div>
+
+                <!-- Tee 4 -->
+                <div class="product-card" data-name="NOIRVA Rose Oversized Tee">
+                    <div class="product-img-box">
+                        <img src="image/noirva-stitch.jpg" alt="NOIRVA Rose Oversized Tee">
+                    </div>
+                    <h3>Rose Oversized Tee</h3>
+                    <div class="options">
+                        <select class="size-select" aria-label="Select Size">
+                            <option value="M">Size: M</option>
+                            <option value="L">Size: L</option>
+                        </select>
+                        <select class="gender-select" aria-label="Select Category">
+                            <option value="Female">Female</option>                        
+                        </select>
+                    </div>
+                    <button class="btn add-to-cart" type="button">Add to Cart</button>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <p>&copy; 2026 NOIRVA. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Cart Drawer -->
+    <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="close-cart" type="button" aria-label="Close Cart">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-footer">
+            <p id="cart-summary">Total Items: 0</p>
+            <button id="clear-cart" class="btn" type="button">Clear Cart</button>
+        </div>
+    </aside>
+    <div id="cart-backdrop" class="cart-backdrop"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
